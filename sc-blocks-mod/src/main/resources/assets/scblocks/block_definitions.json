@@ -1,0 +1,2847 @@
+[
+  {
+    "name": "sc_3108",
+    "game_id": 3108,
+    "category": "contamination",
+    "icon": "radiation1",
+    "kind": "radiation",
+    "level": 1,
+    "color": null
+  },
+  {
+    "name": "sc_3109",
+    "game_id": 3109,
+    "category": "contamination",
+    "icon": "radiation2",
+    "kind": "radiation",
+    "level": 2,
+    "color": null
+  },
+  {
+    "name": "sc_3110",
+    "game_id": 3110,
+    "category": "contamination",
+    "icon": "radiation3",
+    "kind": "radiation",
+    "level": 3,
+    "color": null
+  },
+  {
+    "name": "sc_3111",
+    "game_id": 3111,
+    "category": "contamination",
+    "icon": "thermal1",
+    "kind": "thermal",
+    "level": 1,
+    "color": null
+  },
+  {
+    "name": "sc_3112",
+    "game_id": 3112,
+    "category": "contamination",
+    "icon": "thermal2",
+    "kind": "thermal",
+    "level": 2,
+    "color": null
+  },
+  {
+    "name": "sc_3113",
+    "game_id": 3113,
+    "category": "contamination",
+    "icon": "thermal3",
+    "kind": "thermal",
+    "level": 3,
+    "color": null
+  },
+  {
+    "name": "sc_3114",
+    "game_id": 3114,
+    "category": "contamination",
+    "icon": "biological1",
+    "kind": "biological",
+    "level": 1,
+    "color": null
+  },
+  {
+    "name": "sc_3115",
+    "game_id": 3115,
+    "category": "contamination",
+    "icon": "biological2",
+    "kind": "biological",
+    "level": 2,
+    "color": null
+  },
+  {
+    "name": "sc_3116",
+    "game_id": 3116,
+    "category": "contamination",
+    "icon": "biological3",
+    "kind": "biological",
+    "level": 3,
+    "color": null
+  },
+  {
+    "name": "sc_3117",
+    "game_id": 3117,
+    "category": "contamination",
+    "icon": "psycho1",
+    "kind": "psycho",
+    "level": 1,
+    "color": null
+  },
+  {
+    "name": "sc_3120",
+    "game_id": 3120,
+    "category": "contamination",
+    "icon": "radiation4",
+    "kind": "radiation",
+    "level": 4,
+    "color": null
+  },
+  {
+    "name": "sc_3129",
+    "game_id": 3129,
+    "category": "contamination",
+    "icon": "psycho2",
+    "kind": "psycho",
+    "level": 2,
+    "color": null
+  },
+  {
+    "name": "sc_3130",
+    "game_id": 3130,
+    "category": "contamination",
+    "icon": "psycho3",
+    "kind": "psycho",
+    "level": 3,
+    "color": null
+  },
+  {
+    "name": "sc_3500",
+    "game_id": 3500,
+    "category": "block",
+    "icon": "blok1",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "color": [
+      123,
+      121,
+      122,
+      255
+    ]
+  },
+  {
+    "name": "sc_3501",
+    "game_id": 3501,
+    "category": "block",
+    "icon": "blok2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      139,
+      128,
+      112,
+      255
+    ]
+  },
+  {
+    "name": "sc_3502",
+    "game_id": 3502,
+    "category": "block",
+    "icon": "blok3",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      144,
+      138,
+      129,
+      255
+    ]
+  },
+  {
+    "name": "sc_3503",
+    "game_id": 3503,
+    "category": "block",
+    "icon": "blok4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      122,
+      118,
+      113,
+      255
+    ]
+  },
+  {
+    "name": "sc_3504",
+    "game_id": 3504,
+    "category": "block",
+    "icon": "pripblok1",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      184,
+      157,
+      131,
+      255
+    ]
+  },
+  {
+    "name": "sc_3505",
+    "game_id": 3505,
+    "category": "block",
+    "icon": "pripblok2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      141,
+      154,
+      166,
+      255
+    ]
+  },
+  {
+    "name": "sc_3506",
+    "game_id": 3506,
+    "category": "block",
+    "icon": "pripblok3",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      99,
+      74,
+      68,
+      255
+    ]
+  },
+  {
+    "name": "sc_3507",
+    "game_id": 3507,
+    "category": "block",
+    "icon": "pripblok4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      69,
+      68,
+      68,
+      255
+    ]
+  },
+  {
+    "name": "sc_3508",
+    "game_id": 3508,
+    "category": "block",
+    "icon": "paint_3508",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      143,
+      108,
+      78,
+      255
+    ]
+  },
+  {
+    "name": "sc_3509",
+    "game_id": 3509,
+    "category": "block",
+    "icon": "paint_3509",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      163,
+      145,
+      119,
+      255
+    ]
+  },
+  {
+    "name": "sc_3510",
+    "game_id": 3510,
+    "category": "block",
+    "icon": "asfa",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      128,
+      127,
+      128,
+      255
+    ]
+  },
+  {
+    "name": "sc_3511",
+    "game_id": 3511,
+    "category": "block",
+    "icon": "ston",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      115,
+      112,
+      108,
+      255
+    ]
+  },
+  {
+    "name": "sc_3512",
+    "game_id": 3512,
+    "category": "block",
+    "icon": "ston_plitka",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      175,
+      131,
+      104,
+      255
+    ]
+  },
+  {
+    "name": "sc_3513",
+    "game_id": 3513,
+    "category": "block",
+    "icon": "tucco",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      188,
+      179,
+      183,
+      255
+    ]
+  },
+  {
+    "name": "sc_3514",
+    "game_id": 3514,
+    "category": "block",
+    "icon": "black",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3515",
+    "game_id": 3515,
+    "category": "block",
+    "icon": "target",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      109,
+      91,
+      83,
+      255
+    ]
+  },
+  {
+    "name": "sc_3516",
+    "game_id": 3516,
+    "category": "block",
+    "icon": "mkirpich",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      88,
+      71,
+      62,
+      255
+    ]
+  },
+  {
+    "name": "sc_3517",
+    "game_id": 3517,
+    "category": "block",
+    "icon": "mgril",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      39,
+      19,
+      12,
+      255
+    ]
+  },
+  {
+    "name": "sc_3518",
+    "game_id": 3518,
+    "category": "block",
+    "icon": "mreshproz",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      106,
+      34,
+      16,
+      255
+    ]
+  },
+  {
+    "name": "sc_3519",
+    "game_id": 3519,
+    "category": "block",
+    "icon": "mresh",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      95,
+      21,
+      4,
+      255
+    ]
+  },
+  {
+    "name": "sc_3520",
+    "game_id": 3520,
+    "category": "block",
+    "icon": "mjele",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      81,
+      72,
+      70,
+      255
+    ]
+  },
+  {
+    "name": "sc_3521",
+    "game_id": 3521,
+    "category": "block",
+    "icon": "mplastina",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      86,
+      39,
+      23,
+      255
+    ]
+  },
+  {
+    "name": "sc_3522",
+    "game_id": 3522,
+    "category": "block",
+    "icon": "mrabizaderevo",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      76,
+      58,
+      49,
+      255
+    ]
+  },
+  {
+    "name": "sc_3523",
+    "game_id": 3523,
+    "category": "block",
+    "icon": "mrabiza",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      90,
+      68,
+      61,
+      255
+    ]
+  },
+  {
+    "name": "sc_3524",
+    "game_id": 3524,
+    "category": "block",
+    "icon": "mfon",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      37,
+      36,
+      33,
+      255
+    ]
+  },
+  {
+    "name": "sc_3525",
+    "game_id": 3525,
+    "category": "block",
+    "icon": "mjelekrov",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      92,
+      60,
+      54,
+      255
+    ]
+  },
+  {
+    "name": "sc_3526",
+    "game_id": 3526,
+    "category": "block",
+    "icon": "green",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      13,
+      214,
+      13,
+      255
+    ]
+  },
+  {
+    "name": "sc_3527",
+    "game_id": 3527,
+    "category": "block",
+    "icon": "asfctm",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      138,
+      134,
+      130,
+      255
+    ]
+  },
+  {
+    "name": "sc_3528",
+    "game_id": 3528,
+    "category": "block",
+    "icon": "stena_chaes",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      138,
+      136,
+      138,
+      255
+    ]
+  },
+  {
+    "name": "sc_3529",
+    "game_id": 3529,
+    "category": "block",
+    "icon": "asfctm",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      138,
+      134,
+      130,
+      255
+    ]
+  },
+  {
+    "name": "sc_3530",
+    "game_id": 3530,
+    "category": "block",
+    "icon": "Zamok_1",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      77,
+      71,
+      63,
+      255
+    ]
+  },
+  {
+    "name": "sc_3531",
+    "game_id": 3531,
+    "category": "block",
+    "icon": "Zamok_2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      89,
+      78,
+      65,
+      255
+    ]
+  },
+  {
+    "name": "sc_3532",
+    "game_id": 3532,
+    "category": "block",
+    "icon": "Zamok_3",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3533",
+    "game_id": 3533,
+    "category": "block",
+    "icon": "Zamok_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      83,
+      76,
+      69,
+      255
+    ]
+  },
+  {
+    "name": "sc_3534",
+    "game_id": 3534,
+    "category": "block",
+    "icon": "Zamok_5",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3535",
+    "game_id": 3535,
+    "category": "block",
+    "icon": "Zamok_6",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3536",
+    "game_id": 3536,
+    "category": "block",
+    "icon": "Zamok_7",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      160,
+      143,
+      126,
+      255
+    ]
+  },
+  {
+    "name": "sc_3537",
+    "game_id": 3537,
+    "category": "block",
+    "icon": "Zamok_8",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3538",
+    "game_id": 3538,
+    "category": "block",
+    "icon": "Zamok_9",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3539",
+    "game_id": 3539,
+    "category": "block",
+    "icon": "Zamok_10",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3540",
+    "game_id": 3540,
+    "category": "block",
+    "icon": "Zamok_11",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3541",
+    "game_id": 3541,
+    "category": "block",
+    "icon": "Zamok_12",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3542",
+    "game_id": 3542,
+    "category": "block",
+    "icon": "Zamok_13",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3543",
+    "game_id": 3543,
+    "category": "block",
+    "icon": "Zamok_14",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3544",
+    "game_id": 3544,
+    "category": "block",
+    "icon": "Zamok_15",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3545",
+    "game_id": 3545,
+    "category": "block",
+    "icon": "Zamok_16",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3546",
+    "game_id": 3546,
+    "category": "block",
+    "icon": "Zamok_17",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      101,
+      94,
+      83,
+      254
+    ]
+  },
+  {
+    "name": "sc_3547",
+    "game_id": 3547,
+    "category": "block",
+    "icon": "Zamok_18",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      75,
+      65,
+      58,
+      255
+    ]
+  },
+  {
+    "name": "sc_3548",
+    "game_id": 3548,
+    "category": "block",
+    "icon": "quartz_block_goriz",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3549",
+    "game_id": 3549,
+    "category": "block",
+    "icon": "quartz_block_vertik",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3550",
+    "game_id": 3550,
+    "category": "block",
+    "icon": "quartz_block_krest",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      1,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "sc_3551",
+    "game_id": 3551,
+    "category": "block",
+    "icon": "concrete3551",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      117,
+      112,
+      112,
+      255
+    ]
+  },
+  {
+    "name": "sc_3552",
+    "game_id": 3552,
+    "category": "block",
+    "icon": "Met256",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      118,
+      112,
+      115,
+      255
+    ]
+  },
+  {
+    "name": "sc_3553",
+    "game_id": 3553,
+    "category": "block",
+    "icon": "gofra",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      140,
+      138,
+      146,
+      255
+    ]
+  },
+  {
+    "name": "sc_3554",
+    "game_id": 3554,
+    "category": "block",
+    "icon": "crate",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      72,
+      69,
+      53,
+      255
+    ]
+  },
+  {
+    "name": "sc_3555",
+    "game_id": 3555,
+    "category": "block",
+    "icon": "brick2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      135,
+      110,
+      96,
+      255
+    ]
+  },
+  {
+    "name": "sc_3556",
+    "game_id": 3556,
+    "category": "block",
+    "icon": "brick3",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      164,
+      147,
+      125,
+      255
+    ]
+  },
+  {
+    "name": "sc_3557",
+    "game_id": 3557,
+    "category": "block",
+    "icon": "brick4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      145,
+      108,
+      96,
+      255
+    ]
+  },
+  {
+    "name": "sc_3558",
+    "game_id": 3558,
+    "category": "block",
+    "icon": "skala",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      88,
+      85,
+      84,
+      255
+    ]
+  },
+  {
+    "name": "sc_3559",
+    "game_id": 3559,
+    "category": "block",
+    "icon": "birch2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      138,
+      139,
+      138,
+      255
+    ]
+  },
+  {
+    "name": "sc_3560",
+    "game_id": 3560,
+    "category": "block",
+    "icon": "pobel",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      161,
+      155,
+      152,
+      255
+    ]
+  },
+  {
+    "name": "sc_3561",
+    "game_id": 3561,
+    "category": "block",
+    "icon": "metalpaitn",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      175,
+      175,
+      175,
+      255
+    ]
+  },
+  {
+    "name": "sc_3562",
+    "game_id": 3562,
+    "category": "block",
+    "icon": "concrete1",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      170,
+      164,
+      158,
+      255
+    ]
+  },
+  {
+    "name": "sc_3563",
+    "game_id": 3563,
+    "category": "block",
+    "icon": "concrete2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      159,
+      159,
+      156,
+      255
+    ]
+  },
+  {
+    "name": "sc_3564",
+    "game_id": 3564,
+    "category": "block",
+    "icon": "concrete3",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      152,
+      149,
+      140,
+      255
+    ]
+  },
+  {
+    "name": "sc_3565",
+    "game_id": 3565,
+    "category": "block",
+    "icon": "concrete4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      96,
+      88,
+      80,
+      255
+    ]
+  },
+  {
+    "name": "sc_3566",
+    "game_id": 3566,
+    "category": "block",
+    "icon": "concrete5",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      108,
+      102,
+      91,
+      255
+    ]
+  },
+  {
+    "name": "sc_3567",
+    "game_id": 3567,
+    "category": "block",
+    "icon": "concrete6",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      109,
+      104,
+      99,
+      255
+    ]
+  },
+  {
+    "name": "sc_3568",
+    "game_id": 3568,
+    "category": "block",
+    "icon": "concrete7",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      109,
+      105,
+      97,
+      255
+    ]
+  },
+  {
+    "name": "sc_3569",
+    "game_id": 3569,
+    "category": "block",
+    "icon": "metal",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      117,
+      87,
+      74,
+      255
+    ]
+  },
+  {
+    "name": "sc_3570",
+    "game_id": 3570,
+    "category": "block",
+    "icon": "wood_burned1",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      59,
+      59,
+      60,
+      255
+    ]
+  },
+  {
+    "name": "sc_3571",
+    "game_id": 3571,
+    "category": "block",
+    "icon": "tiles_dots_blue",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      132,
+      130,
+      129,
+      254
+    ]
+  },
+  {
+    "name": "sc_3572",
+    "game_id": 3572,
+    "category": "block",
+    "icon": "brevna",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      102,
+      95,
+      93,
+      255
+    ]
+  },
+  {
+    "name": "sc_3573",
+    "game_id": 3573,
+    "category": "block",
+    "icon": "wood_mossy1",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      102,
+      92,
+      82,
+      255
+    ]
+  },
+  {
+    "name": "sc_3574",
+    "game_id": 3574,
+    "category": "block",
+    "icon": "wood_mossy2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      79,
+      75,
+      59,
+      255
+    ]
+  },
+  {
+    "name": "sc_3575",
+    "game_id": 3575,
+    "category": "block",
+    "icon": "plaster_blue",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      111,
+      128,
+      146,
+      255
+    ]
+  },
+  {
+    "name": "sc_3576",
+    "game_id": 3576,
+    "category": "block",
+    "icon": "plaster_green",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      116,
+      120,
+      95,
+      254
+    ]
+  },
+  {
+    "name": "sc_3577",
+    "game_id": 3577,
+    "category": "block",
+    "icon": "brick_mossy",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      125,
+      112,
+      78,
+      255
+    ]
+  },
+  {
+    "name": "sc_3578",
+    "game_id": 3578,
+    "category": "block",
+    "icon": "brick_gray",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      122,
+      114,
+      102,
+      254
+    ]
+  },
+  {
+    "name": "sc_3579",
+    "game_id": 3579,
+    "category": "block",
+    "icon": "wood_sprouts",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      101,
+      92,
+      82,
+      255
+    ]
+  },
+  {
+    "name": "sc_3580",
+    "game_id": 3580,
+    "category": "block",
+    "icon": "logs",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      88,
+      77,
+      72,
+      255
+    ]
+  },
+  {
+    "name": "sc_3581",
+    "game_id": 3581,
+    "category": "block",
+    "icon": "tiles_dots_orange",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      138,
+      131,
+      128,
+      254
+    ]
+  },
+  {
+    "name": "sc_3582",
+    "game_id": 3582,
+    "category": "block",
+    "icon": "tiles_mosaic_blue",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      156,
+      152,
+      149,
+      255
+    ]
+  },
+  {
+    "name": "sc_3583",
+    "game_id": 3583,
+    "category": "block",
+    "icon": "container_side_yellow",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      135,
+      127,
+      106,
+      255
+    ]
+  },
+  {
+    "name": "sc_3584",
+    "game_id": 3584,
+    "category": "block",
+    "icon": "container_side_red",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      117,
+      92,
+      88,
+      255
+    ]
+  },
+  {
+    "name": "sc_3585",
+    "game_id": 3585,
+    "category": "block",
+    "icon": "container_face_green",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      97,
+      102,
+      89,
+      255
+    ]
+  },
+  {
+    "name": "sc_3586",
+    "game_id": 3586,
+    "category": "block",
+    "icon": "container_side_green",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      97,
+      95,
+      79,
+      255
+    ]
+  },
+  {
+    "name": "sc_3587",
+    "game_id": 3587,
+    "category": "block",
+    "icon": "50_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      98,
+      94,
+      84,
+      255
+    ]
+  },
+  {
+    "name": "sc_3588",
+    "game_id": 3588,
+    "category": "block",
+    "icon": "51_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      107,
+      98,
+      89,
+      255
+    ]
+  },
+  {
+    "name": "sc_3589",
+    "game_id": 3589,
+    "category": "block",
+    "icon": "52_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      113,
+      103,
+      90,
+      254
+    ]
+  },
+  {
+    "name": "sc_3590",
+    "game_id": 3590,
+    "category": "block",
+    "icon": "53_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      93,
+      80,
+      70,
+      254
+    ]
+  },
+  {
+    "name": "sc_3591",
+    "game_id": 3591,
+    "category": "block",
+    "icon": "3546_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      96,
+      89,
+      79,
+      254
+    ]
+  },
+  {
+    "name": "sc_3592",
+    "game_id": 3592,
+    "category": "block",
+    "icon": "3573_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      108,
+      96,
+      90,
+      255
+    ]
+  },
+  {
+    "name": "sc_3593",
+    "game_id": 3593,
+    "category": "block",
+    "icon": "3574_4",
+    "opaque": true,
+    "collide": true,
+    "rotatable": true,
+    "transparent": false,
+    "color": [
+      75,
+      71,
+      57,
+      255
+    ]
+  },
+  {
+    "name": "sc_3594",
+    "game_id": 3594,
+    "category": "block",
+    "icon": "brick5",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      149,
+      111,
+      93,
+      255
+    ]
+  },
+  {
+    "name": "sc_3595",
+    "game_id": 3595,
+    "category": "block",
+    "icon": "tiles_rhomb",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      121,
+      111,
+      98,
+      254
+    ]
+  },
+  {
+    "name": "sc_3596",
+    "game_id": 3596,
+    "category": "block",
+    "icon": "floor_poured",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      85,
+      81,
+      75,
+      255
+    ]
+  },
+  {
+    "name": "sc_3597",
+    "game_id": 3597,
+    "category": "block",
+    "icon": "tiles_concrete",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      108,
+      104,
+      102,
+      254
+    ]
+  },
+  {
+    "name": "sc_3598",
+    "game_id": 3598,
+    "category": "block",
+    "icon": "wood_red",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      108,
+      78,
+      68,
+      254
+    ]
+  },
+  {
+    "name": "sc_3599",
+    "game_id": 3599,
+    "category": "block",
+    "icon": "concrete_new",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      116,
+      110,
+      99,
+      254
+    ]
+  },
+  {
+    "name": "sc_3600",
+    "game_id": 3600,
+    "category": "block",
+    "icon": "concrete_old",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      111,
+      104,
+      93,
+      254
+    ]
+  },
+  {
+    "name": "sc_3601",
+    "game_id": 3601,
+    "category": "block",
+    "icon": "aerated_concrete",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      130,
+      121,
+      116,
+      254
+    ]
+  },
+  {
+    "name": "sc_3602",
+    "game_id": 3602,
+    "category": "block",
+    "icon": "aerated_concrete_old",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      122,
+      114,
+      108,
+      254
+    ]
+  },
+  {
+    "name": "sc_3603",
+    "game_id": 3603,
+    "category": "block",
+    "icon": "plaster_blue_desaturated",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      112,
+      125,
+      134,
+      254
+    ]
+  },
+  {
+    "name": "sc_3604",
+    "game_id": 3604,
+    "category": "block",
+    "icon": "plaster_green_desaturated",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      115,
+      120,
+      84,
+      254
+    ]
+  },
+  {
+    "name": "sc_3605",
+    "game_id": 3605,
+    "category": "block",
+    "icon": "concrete_crumb",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      99,
+      99,
+      101,
+      254
+    ]
+  },
+  {
+    "name": "sc_3606",
+    "game_id": 3606,
+    "category": "block",
+    "icon": "brick_gray_old",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      123,
+      113,
+      100,
+      254
+    ]
+  },
+  {
+    "name": "sc_3607",
+    "game_id": 3607,
+    "category": "block",
+    "icon": "brick_gray_unique",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      125,
+      115,
+      103,
+      254
+    ]
+  },
+  {
+    "name": "sc_3608",
+    "game_id": 3608,
+    "category": "block",
+    "icon": "beige_paint",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      168,
+      163,
+      150,
+      255
+    ]
+  },
+  {
+    "name": "sc_3609",
+    "game_id": 3609,
+    "category": "block",
+    "icon": "concrete_plates",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      122,
+      120,
+      118,
+      254
+    ]
+  },
+  {
+    "name": "sc_3610",
+    "game_id": 3610,
+    "category": "block",
+    "icon": "metal_plates",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      125,
+      108,
+      96,
+      254
+    ]
+  },
+  {
+    "name": "sc_3611",
+    "game_id": 3611,
+    "category": "block",
+    "icon": "asphalt1",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      81,
+      81,
+      80,
+      255
+    ]
+  },
+  {
+    "name": "sc_3612",
+    "game_id": 3612,
+    "category": "block",
+    "icon": "asphalt2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      82,
+      82,
+      79,
+      255
+    ]
+  },
+  {
+    "name": "sc_3613",
+    "game_id": 3613,
+    "category": "block",
+    "icon": "mud_leaves",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      97,
+      75,
+      57,
+      255
+    ]
+  },
+  {
+    "name": "sc_3614",
+    "game_id": 3614,
+    "category": "block",
+    "icon": "brick_gray_mossy",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      120,
+      113,
+      86,
+      254
+    ]
+  },
+  {
+    "name": "sc_3615",
+    "game_id": 3615,
+    "category": "block",
+    "icon": "concrete_plates_3615",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      123,
+      120,
+      115,
+      255
+    ]
+  },
+  {
+    "name": "sc_3616",
+    "game_id": 3616,
+    "category": "block",
+    "icon": "metal_plates_perforated",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      119,
+      108,
+      99,
+      254
+    ]
+  },
+  {
+    "name": "sc_3617",
+    "game_id": 3617,
+    "category": "block",
+    "icon": "plywood",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      146,
+      133,
+      122,
+      254
+    ]
+  },
+  {
+    "name": "sc_3618",
+    "game_id": 3618,
+    "category": "block",
+    "icon": "tiles_mortar",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      94,
+      93,
+      92,
+      254
+    ]
+  },
+  {
+    "name": "sc_3619",
+    "game_id": 3619,
+    "category": "block",
+    "icon": "tiles_mortar_dots",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      100,
+      101,
+      100,
+      254
+    ]
+  },
+  {
+    "name": "sc_3620",
+    "game_id": 3620,
+    "category": "block",
+    "icon": "sand_river",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      117,
+      106,
+      94,
+      254
+    ]
+  },
+  {
+    "name": "sc_3621",
+    "game_id": 3621,
+    "category": "block",
+    "icon": "paint_yellow_brick",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      136,
+      122,
+      108,
+      254
+    ]
+  },
+  {
+    "name": "sc_3622",
+    "game_id": 3622,
+    "category": "block",
+    "icon": "paint_terracotta",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      155,
+      87,
+      67,
+      254
+    ]
+  },
+  {
+    "name": "sc_3623",
+    "game_id": 3623,
+    "category": "block",
+    "icon": "tiles_3623",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      146,
+      136,
+      122,
+      254
+    ]
+  },
+  {
+    "name": "sc_3624",
+    "game_id": 3624,
+    "category": "block",
+    "icon": "concrete_3624",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      123,
+      118,
+      117,
+      254
+    ]
+  },
+  {
+    "name": "sc_3625",
+    "game_id": 3625,
+    "category": "block",
+    "icon": "concrete_3625",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      135,
+      126,
+      118,
+      254
+    ]
+  },
+  {
+    "name": "sc_3626",
+    "game_id": 3626,
+    "category": "block",
+    "icon": "concrete_3626",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      127,
+      123,
+      122,
+      254
+    ]
+  },
+  {
+    "name": "sc_3627",
+    "game_id": 3627,
+    "category": "block",
+    "icon": "office_ceiling",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      181,
+      176,
+      165,
+      254
+    ]
+  },
+  {
+    "name": "sc_3630",
+    "game_id": 3630,
+    "category": "block",
+    "icon": "metal_3630",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      92,
+      77,
+      69,
+      254
+    ]
+  },
+  {
+    "name": "sc_3631",
+    "game_id": 3631,
+    "category": "block",
+    "icon": "metal_3631",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      96,
+      84,
+      77,
+      254
+    ]
+  },
+  {
+    "name": "sc_3632",
+    "game_id": 3632,
+    "category": "block",
+    "icon": "metal_3632",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      98,
+      82,
+      66,
+      254
+    ]
+  },
+  {
+    "name": "sc_3633",
+    "game_id": 3633,
+    "category": "block",
+    "icon": "metal_3633",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      91,
+      77,
+      67,
+      254
+    ]
+  },
+  {
+    "name": "sc_3634",
+    "game_id": 3634,
+    "category": "block",
+    "icon": "metal_3634",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      97,
+      77,
+      62,
+      254
+    ]
+  },
+  {
+    "name": "sc_3635",
+    "game_id": 3635,
+    "category": "block",
+    "icon": "metal_3635",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      89,
+      75,
+      61,
+      254
+    ]
+  },
+  {
+    "name": "sc_3636",
+    "game_id": 3636,
+    "category": "block",
+    "icon": "concrete_3636",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      105,
+      107,
+      103,
+      255
+    ]
+  },
+  {
+    "name": "sc_3637",
+    "game_id": 3637,
+    "category": "block",
+    "icon": "ruberoid_3637",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      77,
+      75,
+      73,
+      254
+    ]
+  },
+  {
+    "name": "sc_3638",
+    "game_id": 3638,
+    "category": "block",
+    "icon": "rock_3638",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      113,
+      103,
+      92,
+      254
+    ]
+  },
+  {
+    "name": "sc_3639",
+    "game_id": 3639,
+    "category": "block",
+    "icon": "rock_3639",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      101,
+      99,
+      96,
+      254
+    ]
+  },
+  {
+    "name": "sc_3640",
+    "game_id": 3640,
+    "category": "block",
+    "icon": "rock_3640",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      99,
+      89,
+      76,
+      254
+    ]
+  },
+  {
+    "name": "sc_3641",
+    "game_id": 3641,
+    "category": "block",
+    "icon": "tiles_14_2",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      90,
+      77,
+      65,
+      254
+    ]
+  },
+  {
+    "name": "sc_3642",
+    "game_id": 3642,
+    "category": "block",
+    "icon": "tiles_14_3",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      94,
+      79,
+      54,
+      254
+    ]
+  },
+  {
+    "name": "sc_3643",
+    "game_id": 3643,
+    "category": "block",
+    "icon": "concrete_3643",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      121,
+      118,
+      109,
+      254
+    ]
+  },
+  {
+    "name": "sc_3644",
+    "game_id": 3644,
+    "category": "block",
+    "icon": "pobel_3644",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      155,
+      151,
+      143,
+      255
+    ]
+  },
+  {
+    "name": "sc_3645",
+    "game_id": 3645,
+    "category": "block",
+    "icon": "brick_3645",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      103,
+      86,
+      75,
+      254
+    ]
+  },
+  {
+    "name": "sc_3646",
+    "game_id": 3646,
+    "category": "block",
+    "icon": "brick_3646",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      121,
+      109,
+      100,
+      254
+    ]
+  },
+  {
+    "name": "sc_3647",
+    "game_id": 3647,
+    "category": "block",
+    "icon": "brick_3647",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      147,
+      139,
+      130,
+      254
+    ]
+  },
+  {
+    "name": "sc_3648",
+    "game_id": 3648,
+    "category": "block",
+    "icon": "rock_3648",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      41,
+      41,
+      43,
+      254
+    ]
+  },
+  {
+    "name": "sc_3650",
+    "game_id": 3650,
+    "category": "block",
+    "icon": "metal_3650",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      135,
+      125,
+      111,
+      254
+    ]
+  },
+  {
+    "name": "sc_3651",
+    "game_id": 3651,
+    "category": "block",
+    "icon": "metal_3651",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      141,
+      137,
+      130,
+      255
+    ]
+  },
+  {
+    "name": "sc_3652",
+    "game_id": 3652,
+    "category": "block",
+    "icon": "concrete_3652",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      154,
+      148,
+      140,
+      254
+    ]
+  },
+  {
+    "name": "sc_3653",
+    "game_id": 3653,
+    "category": "block",
+    "icon": "concrete_3653_trim",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      142,
+      137,
+      129,
+      254
+    ]
+  },
+  {
+    "name": "sc_3654",
+    "game_id": 3654,
+    "category": "block",
+    "icon": "industrial_window",
+    "opaque": false,
+    "collide": true,
+    "rotatable": false,
+    "transparent": true,
+    "color": [
+      54,
+      51,
+      47,
+      137
+    ]
+  },
+  {
+    "name": "sc_3655",
+    "game_id": 3655,
+    "category": "block",
+    "icon": "brick_3655",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      82,
+      69,
+      62,
+      254
+    ]
+  },
+  {
+    "name": "sc_3656",
+    "game_id": 3656,
+    "category": "block",
+    "icon": "wallpaper_3656",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      113,
+      116,
+      114,
+      255
+    ]
+  },
+  {
+    "name": "sc_3657",
+    "game_id": 3657,
+    "category": "block",
+    "icon": "wallpaper_3657",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      139,
+      134,
+      106,
+      255
+    ]
+  },
+  {
+    "name": "sc_3658",
+    "game_id": 3658,
+    "category": "block",
+    "icon": "wallpaper_3658",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      183,
+      170,
+      159,
+      255
+    ]
+  },
+  {
+    "name": "sc_3659",
+    "game_id": 3659,
+    "category": "block",
+    "icon": "wallpaper_3659",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      159,
+      139,
+      109,
+      255
+    ]
+  },
+  {
+    "name": "sc_3660",
+    "game_id": 3660,
+    "category": "block",
+    "icon": "concrete_plates_3660",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      158,
+      159,
+      153,
+      254
+    ]
+  },
+  {
+    "name": "sc_3661",
+    "game_id": 3661,
+    "category": "block",
+    "icon": "concrete_plates_3661",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      149,
+      147,
+      142,
+      254
+    ]
+  },
+  {
+    "name": "sc_3662",
+    "game_id": 3662,
+    "category": "block",
+    "icon": "construction_debris_3662",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      87,
+      80,
+      73,
+      254
+    ]
+  },
+  {
+    "name": "sc_3663",
+    "game_id": 3663,
+    "category": "block",
+    "icon": "wood_trim_3663",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      98,
+      64,
+      38,
+      254
+    ]
+  },
+  {
+    "name": "sc_3664",
+    "game_id": 3664,
+    "category": "block",
+    "icon": "granite_plates_3664",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      109,
+      107,
+      108,
+      254
+    ]
+  },
+  {
+    "name": "sc_3665",
+    "game_id": 3665,
+    "category": "block",
+    "icon": "floor_poured_3665",
+    "opaque": true,
+    "collide": true,
+    "rotatable": false,
+    "transparent": false,
+    "color": [
+      130,
+      126,
+      119,
+      254
+    ]
+  },
+  {
+    "name": "sc_4019",
+    "game_id": 4019,
+    "category": "contamination_water",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      85,
+      79,
+      67,
+      184
+    ]
+  },
+  {
+    "name": "sc_4020",
+    "game_id": 4020,
+    "category": "contamination_water",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      85,
+      79,
+      67,
+      184
+    ]
+  },
+  {
+    "name": "sc_4021",
+    "game_id": 4021,
+    "category": "contamination_water",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      85,
+      79,
+      67,
+      184
+    ]
+  },
+  {
+    "name": "sc_4027",
+    "game_id": 4027,
+    "category": "contamination_water",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      85,
+      79,
+      67,
+      184
+    ]
+  },
+  {
+    "name": "sc_4030",
+    "game_id": 4030,
+    "category": "contamination_leaves",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      119,
+      119,
+      119,
+      235
+    ]
+  },
+  {
+    "name": "sc_4031",
+    "game_id": 4031,
+    "category": "contamination_leaves",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      62,
+      68,
+      43,
+      232
+    ]
+  },
+  {
+    "name": "sc_4032",
+    "game_id": 4032,
+    "category": "contamination_leaves",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      63,
+      70,
+      48,
+      235
+    ]
+  },
+  {
+    "name": "sc_4033",
+    "game_id": 4033,
+    "category": "contamination_leaves",
+    "icon": null,
+    "kind": "radiation",
+    "level": 1,
+    "color": [
+      135,
+      135,
+      135,
+      222
+    ]
+  }
+]
