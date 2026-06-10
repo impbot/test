@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "scblocks",
+    "name": "SC Blocks",
+    "description": "Recreates the block mechanics from the SC Map Dump (STALCRAFT) data as Minecraft 1.7.10 Forge blocks: configurable solid blocks plus radiation/thermal/biological/psycho contamination fields, contaminated water and contaminated leaves. Model-blocks are intentionally excluded.",
+    "version": "${modVersion}",
+    "mcversion": "1.7.10",
+    "authorList": ["SC Map Dump"],
+    "logoFile": "",
+    "url": "",
+    "credits": "Generated from the SC Map Dump reverse-engineered block registry."
+  }
+]

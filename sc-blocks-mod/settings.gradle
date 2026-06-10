@@ -1,0 +1,9 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+        maven { url = "https://nexus.gtnewhorizons.com/repository/public/" }
+    }
+}
+
+rootProject.name = "sc-blocks-mod"
